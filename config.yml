@@ -1,0 +1,20 @@
+{
+  "logger": {
+    "mode": "ANALYTICS",
+    "colors": true,
+    "export_json": true,
+    "output_dir": "logs"
+  },
+  "paths": {
+    "set_root": "data/set1"
+  },
+  "simulation": {
+    "seed": null,
+    "games": 1,
+    "max_rounds": 40,
+    "num_players": 8,
+    "agent_types": [
+      "random"
+    ]
+  }
+}

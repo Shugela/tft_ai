@@ -1,0 +1,983 @@
+[
+  {
+    "name": "Demon",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "mana_on_attack": 10.0
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "mana_on_attack": 20.0
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "mana_on_attack": 30.0
+        }
+      }
+    ],
+    "description": "Demon's basic attacks have a 40% chance to reduce target's current mana by 20 and restore mana to the Demon.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "15 mana"
+      },
+      {
+        "count": 4,
+        "effect_text": "30 mana"
+      },
+      {
+        "count": 6,
+        "effect_text": "45 mana"
+      }
+    ],
+    "champions": [
+      "Aatrox",
+      "Brand",
+      "Elise",
+      "Evelynn",
+      "Morgana",
+      "Swain",
+      "Varus"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Dragon",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "magic_resistance": 75.0
+        }
+      }
+    ],
+    "description": "While at least 2 Dragons are in play, all Dragons gain 75% resistance to magic damage.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "While at least 2 Dragons are in play, all Dragons gain 75% resistance to magic damage."
+      }
+    ],
+    "champions": [
+      "Aurelion Sol",
+      "Pantheon",
+      "Shyvana"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Exile",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 1,
+        "bonuses": {
+          "hp": 150.0
+        }
+      }
+    ],
+    "description": "Exiles start combat with a shield equal to 100% of maximum health when not placed adjacent to an ally. The shield does not scale with ability power .",
+    "raw_tiers": [
+      {
+        "count": 1,
+        "effect_text": "Exiles start combat with a shield equal to 100% of maximum health when not placed adjacent to an ally. The shield does not scale with ability power ."
+      }
+    ],
+    "champions": [
+      "Yasuo"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Glacial",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "on_hit_bonus_damage": 8.0
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "on_hit_bonus_damage": 18.0
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "on_hit_bonus_damage": 30.0
+        }
+      }
+    ],
+    "description": "Glacials' basic attacks have a chance to stun their target for 1.5 seconds on-hit.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "20%"
+      },
+      {
+        "count": 4,
+        "effect_text": "33%"
+      },
+      {
+        "count": 6,
+        "effect_text": "50%"
+      }
+    ],
+    "champions": [
+      "Anivia",
+      "Ashe",
+      "Braum",
+      "Lissandra",
+      "Sejuani",
+      "Volibear"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Hextech",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {}
+      },
+      {
+        "count": 4,
+        "bonuses": {}
+      }
+    ],
+    "description": "At the start of combat, an ally Hextech launches and detonates a pulse bomb at an enemy unit with at least one item, disabling the items of nearby enemies for 5 seconds.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "1-hex radius area"
+      },
+      {
+        "count": 4,
+        "effect_text": "2-hex radius area"
+      }
+    ],
+    "champions": [
+      "Camille",
+      "Jayce",
+      "Jinx",
+      "Vi"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Imperial",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "attack_damage": 15.0
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "attack_damage": 30.0
+        }
+      }
+    ],
+    "description": "At the start of combat, select Imperials are empowered to deal double damage. This does not affect items.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "One random Imperial"
+      },
+      {
+        "count": 4,
+        "effect_text": "All Imperials"
+      }
+    ],
+    "champions": [
+      "Darius",
+      "Draven",
+      "Katarina",
+      "Swain"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Ninja",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 1,
+        "bonuses": {
+          "attack_damage": 15.0,
+          "spell_power": 0.1
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "attack_damage": 45.0,
+          "spell_power": 0.3
+        }
+      }
+    ],
+    "description": "Ninjas gain bonus attack damage and ability power .",
+    "raw_tiers": [
+      {
+        "count": 1,
+        "effect_text": "Ninjas gain bonus attack damage and ability power ."
+      },
+      {
+        "count": 4,
+        "effect_text": "Ninjas gain bonus attack damage and ability power ."
+      }
+    ],
+    "champions": [
+      "Akali",
+      "Kennen",
+      "Shen",
+      "Zed"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Noble",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 3,
+        "bonuses": {
+          "armor": 25.0,
+          "magic_resistance": 25.0,
+          "lifesteal": 0.15
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "armor": 50.0,
+          "magic_resistance": 50.0,
+          "lifesteal": 0.3
+        }
+      }
+    ],
+    "description": "At the start of combat, select allies gain 50 armor and 50 magic resistance and basic attacks restore 30 health on-hit",
+    "raw_tiers": [
+      {
+        "count": 3,
+        "effect_text": "A random ally"
+      },
+      {
+        "count": 6,
+        "effect_text": "The whole team"
+      }
+    ],
+    "champions": [
+      "Fiora",
+      "Garen",
+      "Kayle",
+      "Leona",
+      "Lucian",
+      "Vayne"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Phantom",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "on_hit_bonus_damage": 25.0
+        }
+      }
+    ],
+    "description": "While at least 2 Phantoms are in play, at the start of combat, a random enemy's health is set to 100. Works against epic monsters, but sets their health to 66.7% of their maximum health.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "While at least 2 Phantoms are in play, at the start of combat, a random enemy's health is set to 100. Works against epic monsters, but sets their health to 66.7% of their maximum health."
+      }
+    ],
+    "champions": [
+      "Karthus",
+      "Kindred",
+      "Mordekaiser"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Pirate",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 3,
+        "bonuses": {
+          "bonus_gold": 1.0
+        }
+      }
+    ],
+    "description": "While at least 3 Pirates are in play, at the end of each round against another player, spawns a chest that grants between 0 and 4, with an average value of 1.75 per chest.",
+    "raw_tiers": [
+      {
+        "count": 3,
+        "effect_text": "While at least 3 Pirates are in play, at the end of each round against another player, spawns a chest that grants between 0 and 4, with an average value of 1.75 per chest."
+      }
+    ],
+    "champions": [
+      "Gangplank",
+      "Graves",
+      "Miss Fortune",
+      "Pyke",
+      "Twisted Fate"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Robot",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 1,
+        "bonuses": {
+          "mana_start": 125.0
+        }
+      }
+    ],
+    "description": "Robots begin combat with full mana.",
+    "raw_tiers": [
+      {
+        "count": 1,
+        "effect_text": "Robots begin combat with full mana."
+      }
+    ],
+    "champions": [
+      "Blitzcrank"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Void",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "on_hit_bonus_damage": 10.0
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "on_hit_bonus_damage": 20.0
+        }
+      }
+    ],
+    "description": "Basic attacks and Special Abilities from select Void units deal true damage.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "A random Void ally"
+      },
+      {
+        "count": 4,
+        "effect_text": "All Voids."
+      }
+    ],
+    "champions": [
+      "Cho'Gath",
+      "Kai'Sa",
+      "Kassadin",
+      "Kha'Zix",
+      "Rek'Sai"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Wild",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "attack_speed": 0.2
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "attack_speed": 0.4
+        }
+      }
+    ],
+    "description": "Select allies become empowered, causing their basic attacks to generate stacks of Fury, up to 5. Each stack gives 10% attack speed, up to 50% attack speed.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "Allied Wilds"
+      },
+      {
+        "count": 4,
+        "effect_text": "All allies. All allied basic attacks cannot be dodged ."
+      }
+    ],
+    "champions": [
+      "Ahri",
+      "Gnar",
+      "Nidalee",
+      "Rengar",
+      "Warwick"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Yordle",
+    "category": "origin",
+    "thresholds": [
+      {
+        "count": 3,
+        "bonuses": {
+          "dodge_chance": 0.3
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "dodge_chance": 0.6
+        }
+      },
+      {
+        "count": 9,
+        "bonuses": {
+          "dodge_chance": 0.9
+        }
+      }
+    ],
+    "description": "Yordles have a chance to dodge enemy basic attacks and on-hit effects.",
+    "raw_tiers": [
+      {
+        "count": 3,
+        "effect_text": "30%"
+      },
+      {
+        "count": 6,
+        "effect_text": "60%"
+      },
+      {
+        "count": 9,
+        "effect_text": "90%"
+      }
+    ],
+    "champions": [
+      "Gnar",
+      "Kennen",
+      "Lulu",
+      "Poppy",
+      "Tristana",
+      "Veigar"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Assassin",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 3,
+        "bonuses": {
+          "crit_chance": 0.05
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "crit_chance": 0.2
+        }
+      },
+      {
+        "count": 9,
+        "bonuses": {
+          "crit_chance": 0.3
+        }
+      }
+    ],
+    "description": "Innate: At the start of combat, Assassins stealth and become invulnerable for a short duration and leap to the farthest enemy. Assassins gain bonus critical strike damage and bonus critical strike chance.",
+    "raw_tiers": [
+      {
+        "count": 3,
+        "effect_text": "+75% crit damage and +5% crit chance"
+      },
+      {
+        "count": 6,
+        "effect_text": "+150% crit damage and +20% crit chance"
+      },
+      {
+        "count": 9,
+        "effect_text": "+225% crit damage and +30% crit chance"
+      }
+    ],
+    "champions": [
+      "Akali",
+      "Evelynn",
+      "Kai'Sa",
+      "Katarina",
+      "Kha'Zix",
+      "Pyke",
+      "Rengar",
+      "Zed"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Blademaster",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 3,
+        "bonuses": {
+          "attack_speed": 0.2
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "attack_speed": 0.45
+        }
+      },
+      {
+        "count": 9,
+        "bonuses": {
+          "attack_speed": 0.8
+        }
+      }
+    ],
+    "description": "Blademasters' basic attack have 45% chance to trigger additional attacks against their target. These additional attacks deal damage like basic attacks, trigger on-hit and on-attack effects, and generate mana.",
+    "raw_tiers": [
+      {
+        "count": 3,
+        "effect_text": "1 additional attack"
+      },
+      {
+        "count": 6,
+        "effect_text": "2 additional attacks"
+      },
+      {
+        "count": 9,
+        "effect_text": "4 additional attacks"
+      }
+    ],
+    "champions": [
+      "Aatrox",
+      "Camille",
+      "Draven",
+      "Fiora",
+      "Gangplank",
+      "Shen",
+      "Yasuo"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Brawler",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "hp": 250.0
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "hp": 500.0
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "hp": 900.0
+        }
+      }
+    ],
+    "description": "Brawlers gain additional maximum health.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "+250"
+      },
+      {
+        "count": 4,
+        "effect_text": "+500"
+      },
+      {
+        "count": 6,
+        "effect_text": "+900"
+      }
+    ],
+    "champions": [
+      "Blitzcrank",
+      "Cho'Gath",
+      "Rek'Sai",
+      "Vi",
+      "Volibear",
+      "Warwick"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Elementalist",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 3,
+        "bonuses": {
+          "mana_on_attack": 10.0
+        }
+      }
+    ],
+    "description": "Innate: Elementalists' basic attacks grant twice as much mana. While at least 3 Elementalists are in play, at the start of combat, summons a Golem adjacent to one of your Elementalists. This effect will fail if there are no valid spaces. The Golem has 2200 health, 100 attack damage, and 40 armor.",
+    "raw_tiers": [
+      {
+        "count": 3,
+        "effect_text": "Innate: Elementalists' basic attacks grant twice as much mana. While at least 3 Elementalists are in play, at the start of combat, summons a Golem adjacent to one of your Elementalists. This effect will fail if there are no valid spaces. The Golem has 2200 health, 100 attack damage, and 40 armor."
+      }
+    ],
+    "champions": [
+      "Anivia",
+      "Brand",
+      "Kennen",
+      "Lissandra"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Guardian",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "armor": 40.0
+        }
+      }
+    ],
+    "description": "While at least 2 Guardians are in play, at the start of combat, Guardians grant 40 armor to adjacent allies for the rest of the combat. This effect can stack any number of times for each adjacent Guardian. Guardians do not buff themselves, but can buff other Guardians .",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "While at least 2 Guardians are in play, at the start of combat, Guardians grant 40 armor to adjacent allies for the rest of the combat. This effect can stack any number of times for each adjacent Guardian. Guardians do not buff themselves, but can buff other Guardians ."
+      }
+    ],
+    "champions": [
+      "Braum",
+      "Leona",
+      "Pantheon"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Gunslinger",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "on_hit_bonus_damage": 12.0
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "on_hit_bonus_damage": 24.0
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "on_hit_bonus_damage": 40.0
+        }
+      }
+    ],
+    "description": "Gunslingers' basic attacks have a 50% chance to fire additional bullets at other enemies within range. These bullets deal damage like basic attacks and apply on-hit effects.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "1 additional attack"
+      },
+      {
+        "count": 4,
+        "effect_text": "2 additional attacks"
+      },
+      {
+        "count": 6,
+        "effect_text": "4 additional attacks"
+      }
+    ],
+    "champions": [
+      "Gangplank",
+      "Graves",
+      "Jinx",
+      "Lucian",
+      "Miss Fortune",
+      "Tristana"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Knight",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "armor": 15.0
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "armor": 30.0
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "armor": 60.0
+        }
+      }
+    ],
+    "description": "All allies block a flat amount of damage from all sources.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "15 damage reduced"
+      },
+      {
+        "count": 4,
+        "effect_text": "30 damage reduced"
+      },
+      {
+        "count": 6,
+        "effect_text": "60 damage reduced"
+      }
+    ],
+    "champions": [
+      "Darius",
+      "Garen",
+      "Kayle",
+      "Mordekaiser",
+      "Poppy",
+      "Sejuani"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Ranger",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 2,
+        "bonuses": {
+          "attack_speed": 0.2
+        }
+      },
+      {
+        "count": 4,
+        "bonuses": {
+          "attack_speed": 0.4
+        }
+      }
+    ],
+    "description": "Every 3 seconds, Rangers have a chance to gain double attack speed for 3 seconds.",
+    "raw_tiers": [
+      {
+        "count": 2,
+        "effect_text": "40% chance"
+      },
+      {
+        "count": 4,
+        "effect_text": "70% chance"
+      }
+    ],
+    "champions": [
+      "Ashe",
+      "Kai'Sa",
+      "Kindred",
+      "Varus",
+      "Vayne"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Shapeshifter",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 3,
+        "bonuses": {
+          "hp": 300.0
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "hp": 600.0
+        }
+      }
+    ],
+    "description": "When Shapeshifters activate their Special Ability for the first time, they gain additional maximum health and heal for the amount gained.",
+    "raw_tiers": [
+      {
+        "count": 3,
+        "effect_text": "+60% of maximum health"
+      },
+      {
+        "count": 6,
+        "effect_text": "+100% of maximum health"
+      }
+    ],
+    "champions": [
+      "Elise",
+      "Gnar",
+      "Jayce",
+      "Nidalee",
+      "Shyvana",
+      "Swain"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  },
+  {
+    "name": "Sorcerer",
+    "category": "class",
+    "thresholds": [
+      {
+        "count": 3,
+        "bonuses": {
+          "spell_power": 0.4
+        }
+      },
+      {
+        "count": 6,
+        "bonuses": {
+          "spell_power": 1.2
+        }
+      },
+      {
+        "count": 9,
+        "bonuses": {
+          "spell_power": 2.0
+        }
+      }
+    ],
+    "description": "Innate: Sorcerers' basic attacks grant twice as much mana.All allies gain ability power .",
+    "raw_tiers": [
+      {
+        "count": 3,
+        "effect_text": "+40"
+      },
+      {
+        "count": 6,
+        "effect_text": "+120"
+      },
+      {
+        "count": 9,
+        "effect_text": "+200"
+      }
+    ],
+    "champions": [
+      "Ahri",
+      "Aurelion Sol",
+      "Karthus",
+      "Kassadin",
+      "Lulu",
+      "Morgana",
+      "Twisted Fate",
+      "Veigar"
+    ],
+    "source": {
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Beta_Set"
+    },
+    "simulation_note": "thresholds.bonuses remain simplified numeric approximations for the current simulator. raw_tiers and description preserve the sourced Set 1 synergy text."
+  }
+]

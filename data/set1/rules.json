@@ -1,0 +1,184 @@
+{
+  "patch_snapshot": "Set 1 launch window (Patch 9.13 released June 26, 2019; shop odds snapshot published July 1, 2019)",
+  "starting_hp": 100,
+  "starting_gold": 0,
+  "starting_level": 2,
+  "starting_xp": 0,
+  "max_level": 9,
+  "shop_size": 5,
+  "bench_size": 9,
+  "item_bench_size": 10,
+  "board_rows": 3,
+  "board_columns": 7,
+  "max_rounds": 60,
+  "base_income": 5,
+  "interest_cap": 5,
+  "interest_divisor": 10,
+  "win_bonus": 0,
+  "refresh_cost": 2,
+  "xp_cost": 4,
+  "xp_per_buy": 4,
+  "max_shop_actions_per_round": 8,
+  "level_xp": {
+    "2": 2,
+    "3": 4,
+    "4": 4,
+    "5": 8,
+    "6": 12,
+    "7": 16,
+    "8": 18
+  },
+  "board_size_by_level": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9
+  },
+  "shared_pool_by_cost": {
+    "1": 39,
+    "2": 26,
+    "3": 21,
+    "4": 13,
+    "5": 10
+  },
+  "combat_timeout_seconds": 40,
+  "draw_damage": 0,
+  "round_damage_base": 2,
+  "round_damage_increase_every": 4,
+  "actual_rules": {
+    "simulated_round_starts_at": "1-2",
+    "xp_gain_per_round": 2,
+    "xp_buy": {
+      "gold_cost": 4,
+      "xp_gain": 4
+    },
+    "total_xp_to_reach_level": {
+      "3": 2,
+      "4": 6,
+      "5": 10,
+      "6": 18,
+      "7": 30,
+      "8": 46,
+      "9": 64
+    },
+    "passive_income_by_round": {
+      "1-2": 2,
+      "1-3": 2,
+      "1-4": 3,
+      "2-1": 4,
+      "2-2+": 5
+    },
+    "interest": {
+      "per_10_gold": 1,
+      "cap": 5
+    },
+    "streak_bonus": {
+      "2-4": 1,
+      "5-7": 2,
+      "8+": 3
+    },
+    "pirate_bonus_gold_expected_value": 2,
+    "player_damage": {
+      "base_by_stage": {
+        "1": 0,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6
+      },
+      "surviving_unit_damage": 1
+    },
+    "carousel_rounds": [
+      "1-1",
+      "2-4",
+      "3-4",
+      "4-4",
+      "5-4",
+      "6-4",
+      "7-4"
+    ],
+    "pve_rounds": {
+      "1-2": "2 melee minions",
+      "1-3": "2 melee minions and 1 ranged minion",
+      "1-4": "2 melee minions and 2 ranged minions",
+      "2-7": "3 Krugs",
+      "3-7": "1 Greater Murk Wolf and 4 Murk Wolves",
+      "4-7": "1 Crimson Raptor and 4 Raptors",
+      "5-7": "1 Dragon",
+      "6-7": "1 Rift Herald",
+      "7-7": "1 Elder Dragon"
+    }
+  },
+  "data_filters": {
+    "exclude_champions": [
+      "Twisted Fate",
+      "Camille",
+      "Jayce",
+      "Jinx",
+      "Vi",
+      "Pantheon",
+      "Kai'Sa"
+    ],
+    "exclude_traits": [
+      "Hextech"
+    ],
+    "exclude_items": [
+      "Sparring Gloves",
+      "Infinity Edge",
+      "Repeating Crossbow",
+      "Iceborn Gauntlet",
+      "Quicksilver",
+      "Jeweled Gauntlet",
+      "Hand of Justice",
+      "Trap Claw",
+      "Thief's Gloves",
+      "Mittens"
+    ]
+  },
+  "sources": [
+    {
+      "label": "League of Legends patch 9.13 release rollout",
+      "url": "https://leagueoflegends.fandom.com/wiki/V9.13"
+    },
+    {
+      "label": "League wiki Set 1 base statistics",
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:List_of_champions/Base_statistics/Set_1"
+    },
+    {
+      "label": "LoLCHESS Set 1 champion stat table",
+      "url": "https://lolchess.gg/champions/set1/stats?hl=en"
+    },
+    {
+      "label": "LoLCHESS Set 1 items guide",
+      "url": "https://lolchess.gg/items/set1/guide?hl=en"
+    },
+    {
+      "label": "LoLCHESS Set 1 synergies",
+      "url": "https://lolchess.gg/synergies/set1?hl=en"
+    },
+    {
+      "label": "Magic Game World TFT champion drop rates updated July 1, 2019",
+      "url": "https://magicgameworld.com/teamfight-tactics-champion-pool-size-and-draw-chances/"
+    },
+    {
+      "label": "League wiki Pirate trait",
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Pirate"
+    },
+    {
+      "label": "League wiki monster rounds",
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Monster"
+    },
+    {
+      "label": "League wiki carousel overview",
+      "url": "https://wiki.leagueoflegends.com/en-us/TFT:Carousel"
+    }
+  ],
+  "simulation_note": "This ruleset targets the Set 1 launch window. When an archived source exposed broad loot categories or an expected value but not a complete public RNG table, the simulator uses deterministic orb-by-rarity rewards or a sourced expectation instead of inventing a hidden probability distribution."
+}

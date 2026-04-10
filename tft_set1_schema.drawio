@@ -1,0 +1,143 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="TFT Set1 Architecture">
+    <mxGraphModel dx="1484" dy="911" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="Architecture POO — Simulation TFT Set 1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="520" y="20" width="560" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend" value="Flèche triangle vide = hérite de&#xa;Flèche simple = composition / utilisation" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="260" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ce" value="classe :&#xa;&lt;b&gt;CombatEntity&lt;/b&gt;&#xa;----------------&#xa;attributs :&#xa;+ entity_id : str&#xa;+ team_id : int&#xa;+ position : Position&#xa;+ alive : bool&#xa;----------------&#xa;méthodes :&#xa;+ update()&#xa;+ receive_damage()&#xa;+ can_act()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="560" y="100" width="300" height="220" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="unit" value="classe abstraite :&#xa;&lt;b&gt;Unit&lt;/b&gt;&#xa;----------------&#xa;attributs :&#xa;+ current_hp : float&#xa;+ mana : ManaState&#xa;+ status_effects : list&#xa;+ items : list&#xa;+ attack_cooldown : float&#xa;----------------&#xa;méthodes :&#xa;+ basic_attack()&#xa;+ cast_if_ready()&#xa;+ get_stats()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="560" y="380" width="300" height="220" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="champ" value="classe :&#xa;&lt;b&gt;ChampionUnit&lt;/b&gt;&#xa;----------------&#xa;attributs :&#xa;+ champion_data : ChampionData&#xa;+ ability : Ability&#xa;+ traits : list[Trait]&#xa;----------------&#xa;méthodes :&#xa;+ star_up()&#xa;+ get_shop_cost()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="680" width="280" height="200" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="summon" value="classe :&#xa;&lt;b&gt;SummonedUnit&lt;/b&gt;&#xa;----------------&#xa;attributs :&#xa;+ owner : ChampionUnit&#xa;+ duration : float&#xa;----------------&#xa;méthodes :&#xa;+ expire()&#xa;+ inherited update()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="760" y="680" width="280" height="200" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ability" value="classe abstraite :&#xa;&lt;b&gt;Ability&lt;/b&gt;&#xa;----------------&#xa;attributs :&#xa;+ mana_cost : int&#xa;+ target_rule : str&#xa;----------------&#xa;méthodes :&#xa;+ cast(caster, ctx)&#xa;+ select_targets()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="100" width="290" height="200" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="damage_ability" value="classe :&#xa;&lt;b&gt;DamageAbility&lt;/b&gt;&#xa;----------------&#xa;+ amount : float&#xa;+ damage_type : str&#xa;+ radius : float" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="980" y="380" width="220" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="buff_ability" value="classe :&#xa;&lt;b&gt;BuffAbility&lt;/b&gt;&#xa;----------------&#xa;+ duration : float&#xa;+ stat_modifiers : dict" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="380" width="220" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="summon_ability" value="classe :&#xa;&lt;b&gt;SummonAbility&lt;/b&gt;&#xa;----------------&#xa;+ summon_type : str&#xa;+ max_summons : int" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="980" y="560" width="220" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="transform_ability" value="classe :&#xa;&lt;b&gt;TransformAbility&lt;/b&gt;&#xa;----------------&#xa;+ transformed_stats : Stats&#xa;+ transform_duration : float" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="560" width="220" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="status" value="classe abstraite :&#xa;&lt;b&gt;StatusEffect&lt;/b&gt;&#xa;----------------&#xa;attributs :&#xa;+ duration : float&#xa;+ source : CombatEntity&#xa;----------------&#xa;méthodes :&#xa;+ on_apply()&#xa;+ on_expire()&#xa;+ on_tick()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="380" width="260" height="200" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="stun" value="classe :&#xa;&lt;b&gt;Stun&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="30" y="680" width="120" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="shield" value="classe :&#xa;&lt;b&gt;Shield&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="170" y="680" width="120" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="polymorph" value="classe :&#xa;&lt;b&gt;Polymorph&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="310" y="680" width="140" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="trait" value="classe abstraite :&#xa;&lt;b&gt;Trait&lt;/b&gt;&#xa;----------------&#xa;+ name : str&#xa;+ threshold : int&#xa;----------------&#xa;+ apply_bonus()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="780" width="250" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="origin" value="classe :&#xa;&lt;b&gt;OriginTrait&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="980" width="150" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="class_trait" value="classe :&#xa;&lt;b&gt;ClassTrait&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="980" width="150" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="item" value="classe abstraite :&#xa;&lt;b&gt;Item&lt;/b&gt;&#xa;----------------&#xa;+ owner : Unit&#xa;----------------&#xa;+ apply_passive()&#xa;+ on_attack()&#xa;+ on_damage()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="380" width="250" height="170" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="stat_item" value="classe :&#xa;&lt;b&gt;StatItem&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="620" width="120" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="proc_item" value="classe :&#xa;&lt;b&gt;ProcItem&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1570" y="620" width="120" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="game" value="classe :&#xa;&lt;b&gt;TFTGame&lt;/b&gt;&#xa;----------------&#xa;attributs :&#xa;+ players : list[Player]&#xa;+ round_manager : RoundManager&#xa;+ shop_manager : ShopManager&#xa;+ combat_resolver : CombatResolver&#xa;----------------&#xa;méthodes :&#xa;+ setup_game()&#xa;+ run_round()&#xa;+ is_game_over()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="460" y="980" width="340" height="240" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="player" value="classe :&#xa;&lt;b&gt;Player&lt;/b&gt;&#xa;----------------&#xa;attributs :&#xa;+ hp : int&#xa;+ gold : int&#xa;+ level : int&#xa;+ board : Board&#xa;+ bench : Bench&#xa;+ shop : Shop&#xa;----------------&#xa;méthodes :&#xa;+ buy_unit()&#xa;+ move_unit()&#xa;+ sell_unit()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1020" width="290" height="220" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="board" value="classe :&#xa;&lt;b&gt;Board&lt;/b&gt;&#xa;----------------&#xa;+ slots : list[BoardSlot]&#xa;+ active_units()&#xa;+ place_unit()&#xa;+ remove_unit()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1300" width="180" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="bench" value="classe :&#xa;&lt;b&gt;Bench&lt;/b&gt;&#xa;----------------&#xa;+ slots : list[ChampionUnit]&#xa;+ add()&#xa;+ remove()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="260" y="1300" width="180" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="shop" value="classe :&#xa;&lt;b&gt;Shop&lt;/b&gt;&#xa;----------------&#xa;+ offers : list[ChampionData]&#xa;+ refresh()&#xa;+ buy()" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="480" y="1300" width="180" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="resolver" value="classe :&#xa;&lt;b&gt;CombatResolver&lt;/b&gt;&#xa;----------------&#xa;+ event_queue : EventQueue&#xa;+ target_selector : TargetSelector&#xa;+ projectile_system : ProjectileSystem&#xa;+ damage_system : DamageSystem&#xa;----------------&#xa;+ resolve_combat()&#xa;+ step(dt)" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="900" y="1030" width="320" height="220" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" edge="1" parent="1" source="unit" target="ce" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="champ" target="unit" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="summon" target="unit" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="damage_ability" target="ability" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="buff_ability" target="ability" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="summon_ability" target="ability" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="transform_ability" target="ability" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="stun" target="status" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="shield" target="status" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="polymorph" target="status" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="origin" target="trait" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="class_trait" target="trait" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="stat_item" target="item" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="proc_item" target="item" style="endArrow=block;endFill=0;endSize=18;strokeWidth=3;rounded=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c1" edge="1" parent="1" source="champ" target="ability" style="endArrow=open;strokeWidth=2;dashed=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c2" edge="1" parent="1" source="unit" target="status" style="endArrow=open;strokeWidth=2;dashed=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c3" edge="1" parent="1" source="champ" target="trait" style="endArrow=open;strokeWidth=2;dashed=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c4" edge="1" parent="1" source="champ" target="item" style="endArrow=open;strokeWidth=2;dashed=0;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c5" edge="1" parent="1" source="game" target="player" style="endArrow=open;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c6" edge="1" parent="1" source="player" target="board" style="endArrow=open;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c7" edge="1" parent="1" source="player" target="bench" style="endArrow=open;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c8" edge="1" parent="1" source="player" target="shop" style="endArrow=open;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c9" edge="1" parent="1" source="game" target="resolver" style="endArrow=open;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="c10" edge="1" parent="1" source="resolver" target="unit" style="endArrow=open;strokeWidth=2;dashed=1;"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
